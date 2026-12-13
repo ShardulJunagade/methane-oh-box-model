@@ -1,4 +1,4 @@
-"""Download every dataset for the methane-OH box-model project into project_methane/data/raw/.
+"""Download every dataset for the methane-OH box-model project into methane-oh-box-model/data/raw/.
 
 Run from the project folder:
 
